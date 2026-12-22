@@ -5,7 +5,7 @@
   <h1>XPANGWAN</h1>
   <h3>Independent Developer · Android · PlayStation Projects</h3>
   <p>Building independent apps, PlayStation tools, and connected digital experiences.</p>
-  <p><a href="https://xpangwan.github.io/"><strong>PERSONAL WEBSITE</strong></a></p>
+  <p><a href="https://xpangwan.github.io/"><strong>PS4 JAILBREAK WEBSITE</strong></a></p>
   <p dir="rtl">أطوّر تطبيقات وأدوات عملية لنظام Android ومنظومة PlayStation.</p>
   <p>
     <a href="https://github.com/XPANGWAN/Marco-RX6"><img src="https://img.shields.io/badge/FEATURED%20PROJECT-MARCO%20RX6-777777?style=for-the-badge&logo=android&logoColor=white" alt="Featured project MARCO RX6"></a>
@@ -73,7 +73,7 @@ The build passed automated tests, Android lint, signing checks, and payload-inte
 - **YouTube:** [MARCO Channel](https://youtube.com/@marco_rx7)
 - **Main project:** [XPANGWAN/Marco-RX6](https://github.com/XPANGWAN/Marco-RX6)
 - **XP WOBKOT:** [Repository](https://github.com/XPANGWAN/XP-WOBKOT) · [Project host](https://xpangwan.github.io/XP-WOBKOT/)
-- **Website:** [xpangwan.github.io](https://xpangwan.github.io/)
+- **PS4 Jailbreak Website:** [xpangwan.github.io](https://xpangwan.github.io/)
 - **Project issues:** [GitHub Issues](https://github.com/XPANGWAN/Marco-RX6/issues)
 
 ---
@@ -133,6 +133,6 @@ Kotlin · Android · Firebase · Google APIs · GitHub
 - **YouTube:** [قناة MARCO](https://youtube.com/@marco_rx7)
 - **مستودع المشروع:** [XPANGWAN/Marco-RX6](https://github.com/XPANGWAN/Marco-RX6)
 - **XP WOBKOT:** [المستودع](https://github.com/XPANGWAN/XP-WOBKOT) · [صفحة المشروع](https://xpangwan.github.io/XP-WOBKOT/)
-- **موقعي:** [xpangwan.github.io](https://xpangwan.github.io/)
+- **موقع جيلبريك PS4:** [xpangwan.github.io](https://xpangwan.github.io/)
 
 </div>
