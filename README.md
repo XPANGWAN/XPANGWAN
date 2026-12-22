@@ -3,8 +3,9 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/XPANGWAN/Marco-RX6/main/app/src/main/res/drawable/marco_rx6_dragon.png" width="150" alt="MARCO RX6 emblem">
   <h1>XPANGWAN</h1>
-  <h3>Independent App Developer · Android · PlayStation Tools</h3>
-  <p>Building practical apps and tools for Android, PlayStation, and connected communities.</p>
+  <h3>Independent Developer · Android · PlayStation Projects</h3>
+  <p>Building independent apps, PlayStation tools, and connected digital experiences.</p>
+  <p><a href="https://xpangwan.github.io/"><strong>PERSONAL WEBSITE</strong></a></p>
   <p dir="rtl">أطوّر تطبيقات وأدوات عملية لنظام Android ومنظومة PlayStation.</p>
   <p>
     <a href="https://github.com/XPANGWAN/Marco-RX6"><img src="https://img.shields.io/badge/FEATURED%20PROJECT-MARCO%20RX6-777777?style=for-the-badge&logo=android&logoColor=white" alt="Featured project MARCO RX6"></a>
@@ -48,7 +49,7 @@ My flagship project is **MARCO RX6**. I also work on tools for PlayStation Arabi
 |---|---|---|
 | **[MARCO RX6](https://github.com/XPANGWAN/Marco-RX6)** | Android game library, downloads, notifications, FTP tools, and PS4 transfer workflows | Main project · Release 8.85 |
 | **[MARCO RX6 Telegram Bot](https://github.com/XPANGWAN/marco-rx6-telegram-bot)** | Admin workflow for preparing and publishing game posts to community channels | Ongoing maintenance |
-| **[XP PS3 Arabic Studio](https://github.com/XPANGWAN/XP-PS3-Arabic-Studio)** | Web-based workflow concept for organizing PS3 ISO translation and identifying files that need translation | In development |
+| **[XP WOBKOT](https://github.com/XPANGWAN/XP-WOBKOT)** | Independent PS4 host and firmware-routing dashboard, with documented Wobkot/WebKitty path and a separately referenced 14.04 HEN project | Active project |
 
 ## RECENT MARCO RX6 WORK
 
@@ -71,6 +72,8 @@ The build passed automated tests, Android lint, signing checks, and payload-inte
 - **Telegram:** [MARCO RX6 Community](https://t.me/MARCO_RX1)
 - **YouTube:** [MARCO Channel](https://youtube.com/@marco_rx7)
 - **Main project:** [XPANGWAN/Marco-RX6](https://github.com/XPANGWAN/Marco-RX6)
+- **XP WOBKOT:** [Repository](https://github.com/XPANGWAN/XP-WOBKOT) · [Project host](https://xpangwan.github.io/XP-WOBKOT/)
+- **Website:** [xpangwan.github.io](https://xpangwan.github.io/)
 - **Project issues:** [GitHub Issues](https://github.com/XPANGWAN/Marco-RX6/issues)
 
 ---
@@ -90,7 +93,7 @@ The build passed automated tests, Android lint, signing checks, and payload-inte
 
 **مطوّر تطبيقات مستقل ومهتم بأدوات Android وPlayStation.**
 
-أطوّر تطبيقات وأدوات عملية، وأهتم ببناء الميزات من البداية إلى النهاية، وتحسين موثوقية المشاريع، وتقديم واجهات واضحة. مشروعي الرئيسي هو MARCO RX6، إلى جانب أدوات لتنظيم ترجمة ألعاب PS3 العربية وإدارة النشر المجتمعي.
+أطوّر تطبيقات وأدوات عملية، وأهتم ببناء الميزات من البداية إلى النهاية، وتحسين موثوقية المشاريع، وتقديم واجهات واضحة. مشروعي الرئيسي هو MARCO RX6، وأعمل أيضاً على مشروع XP WOBKOT لأدوات واستضافة PS4.
 
 ## المشروع الرئيسي: MARCO RX6
 
@@ -118,7 +121,7 @@ The build passed automated tests, Android lint, signing checks, and payload-inte
 | المشروع | المجال | الحالة |
 |---|---|---|
 | **[MARCO RX6 Telegram Bot](https://github.com/XPANGWAN/marco-rx6-telegram-bot)** | تجهيز منشورات الألعاب وإدارتها ونشرها في قنوات المجتمع | صيانة وتطوير |
-| **[XP PS3 Arabic Studio](https://github.com/XPANGWAN/XP-PS3-Arabic-Studio)** | فكرة أداة ويب لتنظيم ترجمة ملفات ISO لألعاب PS3 وتحديد الملفات التي تحتاج إلى ترجمة | قيد التطوير |
+| **[XP WOBKOT](https://github.com/XPANGWAN/XP-WOBKOT)** | مشروع مستقل لاستضافة PS4 ولوحة توجيه البرامج الثابتة، مع مسار Wobkot/WebKitty وتوثيق منفصل لمشروع HEN 14.04 | مشروع قائم |
 
 ## التقنيات
 
@@ -129,5 +132,7 @@ Kotlin · Android · Firebase · Google APIs · GitHub
 - **Telegram:** [مجتمع MARCO RX6](https://t.me/MARCO_RX1)
 - **YouTube:** [قناة MARCO](https://youtube.com/@marco_rx7)
 - **مستودع المشروع:** [XPANGWAN/Marco-RX6](https://github.com/XPANGWAN/Marco-RX6)
+- **XP WOBKOT:** [المستودع](https://github.com/XPANGWAN/XP-WOBKOT) · [صفحة المشروع](https://xpangwan.github.io/XP-WOBKOT/)
+- **موقعي:** [xpangwan.github.io](https://xpangwan.github.io/)
 
 </div>
