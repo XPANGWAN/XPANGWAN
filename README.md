@@ -1,15 +1,15 @@
 <!-- XPANGWAN | GitHub Profile -->
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/XPANGWAN/Marco-RX6/main/app/src/main/res/drawable/marco_rx6_dragon.png" width="150" alt="MARCO RX6 dragon emblem">
+  <img src="https://raw.githubusercontent.com/XPANGWAN/Marco-RX6/main/app/src/main/res/drawable/marco_rx6_dragon.png" width="150" alt="MARCO RX6 emblem">
   <h1>XPANGWAN</h1>
-  <h3>Independent Android Developer · Creator of MARCO RX6</h3>
-  <p>Turning ideas into useful Android experiences — one feature at a time.</p>
-  <p dir="rtl">أحوّل الأفكار إلى تجارب Android عملية — ميزة بعد أخرى.</p>
+  <h3>Independent App Developer · Android · PlayStation Tools</h3>
+  <p>Building practical apps and tools for Android, PlayStation, and connected communities.</p>
+  <p dir="rtl">أطوّر تطبيقات وأدوات عملية لنظام Android ومنظومة PlayStation.</p>
   <p>
-    <a href="https://github.com/XPANGWAN/Marco-RX6"><img src="https://img.shields.io/badge/FEATURED%20PROJECT-MARCO%20RX6-1677ff?style=for-the-badge&logo=android&logoColor=white" alt="Featured project MARCO RX6"></a>
-    <a href="https://t.me/MARCO_RX1"><img src="https://img.shields.io/badge/TELEGRAM-COMMUNITY-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram community"></a>
-    <a href="https://youtube.com/@marco_rx7"><img src="https://img.shields.io/badge/YOUTUBE-CHANNEL-181818?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube channel"></a>
+    <a href="https://github.com/XPANGWAN/Marco-RX6"><img src="https://img.shields.io/badge/FEATURED%20PROJECT-MARCO%20RX6-777777?style=for-the-badge&logo=android&logoColor=white" alt="Featured project MARCO RX6"></a>
+    <a href="https://t.me/MARCO_RX1"><img src="https://img.shields.io/badge/TELEGRAM-COMMUNITY-555555?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram community"></a>
+    <a href="https://youtube.com/@marco_rx7"><img src="https://img.shields.io/badge/YOUTUBE-CHANNEL-555555?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube channel"></a>
   </p>
 </div>
 
@@ -17,45 +17,61 @@
 
 ## ABOUT
 
-I'm **XPANGWAN**, an independent developer focused on Android applications and practical digital products. I enjoy building features end-to-end, improving reliability, and shaping clear user experiences.
+I'm **XPANGWAN**, an independent developer building Android applications and practical tools around the PlayStation ecosystem. I focus on end-to-end development, reliable workflows, clear interfaces, and improving existing features without disrupting what already works.
 
-My main project is **MARCO RX6**, an Android game-library application built around game discovery, library management, downloads, and connected services.
+My flagship project is **MARCO RX6**. I also work on tools for PlayStation Arabic translation workflows and community publishing.
 
 ## FEATURED PROJECT
 
 <div align="center">
   <h2><a href="https://github.com/XPANGWAN/Marco-RX6">MARCO RX6</a></h2>
   <p><strong>Your games. Your library. Your control.</strong></p>
-  <a href="https://github.com/XPANGWAN/Marco-RX6/releases/latest"><img src="https://img.shields.io/github/v/release/XPANGWAN/Marco-RX6?style=for-the-badge&color=1677ff" alt="Latest MARCO RX6 release"></a>
-  <a href="https://marcorx6app.dpdns.org/#download"><img src="https://img.shields.io/badge/OFFICIAL%20WEBSITE-DOWNLOAD-1677ff?style=for-the-badge&logo=android&logoColor=white" alt="Download from official MARCO RX6 website"></a>
+  <p><strong>Latest verified release: 8.85 · Version code 102</strong></p>
+  <a href="https://github.com/XPANGWAN/Marco-RX6/releases/latest"><img src="https://img.shields.io/github/v/release/XPANGWAN/Marco-RX6?style=for-the-badge&color=777777" alt="Latest MARCO RX6 release"></a>
+  <a href="https://marcorx6app.dpdns.org/#download"><img src="https://img.shields.io/badge/OFFICIAL%20WEBSITE-DOWNLOAD-777777?style=for-the-badge&logo=android&logoColor=white" alt="Download from official MARCO RX6 website"></a>
   <a href="https://github.com/XPANGWAN/Marco-RX6"><img src="https://img.shields.io/github/stars/XPANGWAN/Marco-RX6?style=for-the-badge&color=silver" alt="MARCO RX6 stars"></a>
 </div>
 
 | Focus | Project capabilities |
 |---|---|
 | Game library | Browse, search, filter, and organize a multi-platform catalog |
-| Downloads | Manage downloads with pause, resume, and cancel controls |
-| Accounts | Google sign-in, email authentication, and guest access |
-| Connected services | Google Drive and Blogger integrations |
-| Experience | Customizable interface with Arabic, English, French, and Spanish |
+| Downloads and transfers | Download management, FTP file operations, archive extraction, and supported PS4 BinLoader transfers |
+| Notifications | App updates and supported game-related notifications |
+| Accounts and services | Guest access, Google/email sign-in, Google Drive, and Blogger integrations |
+| Experience | Arabic, English, French, and Spanish; light/dark appearance; vector-based interface elements |
 
-**[Explore the repository](https://github.com/XPANGWAN/Marco-RX6)** · **[Download from the official website](https://marcorx6app.dpdns.org/#download)** · **[GitHub releases](https://github.com/XPANGWAN/Marco-RX6/releases/latest)**
+**[Explore the repository](https://github.com/XPANGWAN/Marco-RX6)** · **[Official download](https://marcorx6app.dpdns.org/#download)** · **[GitHub releases](https://github.com/XPANGWAN/Marco-RX6/releases/latest)**
+
+## OTHER PROJECTS
+
+| Project | Focus | Status |
+|---|---|---|
+| **[MARCO RX6](https://github.com/XPANGWAN/Marco-RX6)** | Android game library, downloads, notifications, FTP tools, and PS4 transfer workflows | Main project · Release 8.85 |
+| **[MARCO RX6 Telegram Bot](https://github.com/XPANGWAN/marco-rx6-telegram-bot)** | Admin workflow for preparing and publishing game posts to community channels | Ongoing maintenance |
+| **[XP PS3 Arabic Studio](https://github.com/XPANGWAN/XP-PS3-Arabic-Studio)** | Web-based workflow concept for organizing PS3 ISO translation and identifying files that need translation | In development |
+
+## RECENT MARCO RX6 WORK
+
+The 8.85 release includes a focused home-screen layout correction: the unused space below **Explore games** on **HOME / ALL** was reduced by 19dp total. The change is limited to the ALL view, preserves Android's safe-bottom inset, and leaves full-screen category pages and game-cover sizing untouched.
+
+The build passed automated tests, Android lint, signing checks, and payload-integrity checks. ARM64, ARM32, and Universal APK artifacts were uploaded, and the stable GitHub Release was published successfully.
 
 ## TECHNOLOGY
 
 <p>
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin">
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase">
+  <img src="https://img.shields.io/badge/Android-777777?style=for-the-badge&logo=android&logoColor=white" alt="Android">
+  <img src="https://img.shields.io/badge/Firebase-777777?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase">
   <img src="https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  <img src="https://img.shields.io/badge/Google%20APIs-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google APIs">
+  <img src="https://img.shields.io/badge/Google%20APIs-777777?style=for-the-badge&logo=google&logoColor=white" alt="Google APIs">
 </p>
 
 ## CONNECT
 
 - **Telegram:** [MARCO RX6 Community](https://t.me/MARCO_RX1)
 - **YouTube:** [MARCO Channel](https://youtube.com/@marco_rx7)
-- **Project repository:** [XPANGWAN/Marco-RX6](https://github.com/XPANGWAN/Marco-RX6)
+- **Main project:** [XPANGWAN/Marco-RX6](https://github.com/XPANGWAN/Marco-RX6)
+- **Project issues:** [GitHub Issues](https://github.com/XPANGWAN/Marco-RX6/issues)
 
 ---
 
@@ -72,34 +88,37 @@ My main project is **MARCO RX6**, an Android game-library application built arou
 
 # XPANGWAN
 
-**مطوّر Android مستقل وصانع MARCO RX6.**
+**مطوّر تطبيقات مستقل ومهتم بأدوات Android وPlayStation.**
 
-أعمل على تحويل الأفكار إلى تجارب Android عملية، وأهتم ببناء الميزات من البداية إلى النهاية، وتحسين موثوقية التطبيقات وتقديم تجربة استخدام واضحة.
+أطوّر تطبيقات وأدوات عملية، وأهتم ببناء الميزات من البداية إلى النهاية، وتحسين موثوقية المشاريع، وتقديم واجهات واضحة. مشروعي الرئيسي هو MARCO RX6، إلى جانب أدوات لتنظيم ترجمة ألعاب PS3 العربية وإدارة النشر المجتمعي.
 
-## المشروع المميز
-
-### MARCO RX6
+## المشروع الرئيسي: MARCO RX6
 
 **ألعابك. مكتبتك. وتحكمك الكامل.**
 
-تطبيق Android لإدارة مكتبة الألعاب واستكشاف كتالوجها، مع أدوات للتنزيل وخدمات Google المتصلة.
+أحدث إصدار تم التحقق من بنائه ونشره: **8.85** · رقم الإصدار **102**.
+
+تطبيق Android لإدارة مكتبة الألعاب واستكشاف كتالوج PlayStation، مع البحث والتصفية والمفضلة والتنزيلات والإشعارات وأدوات FTP وفك ضغط الملفات والنقل المدعوم إلى PS4.
 
 <div align="center">
 
-<a href="https://github.com/XPANGWAN/Marco-RX6/releases/latest"><img src="https://img.shields.io/github/v/release/XPANGWAN/Marco-RX6?style=for-the-badge&color=1677ff" alt="أحدث إصدار من MARCO RX6"></a>
-<a href="https://marcorx6app.dpdns.org/#download"><img src="https://img.shields.io/badge/الموقع%20الرسمي-تحميل-1677ff?style=for-the-badge&logo=android&logoColor=white" alt="التحميل من الموقع الرسمي"></a>
+<a href="https://github.com/XPANGWAN/Marco-RX6/releases/latest"><img src="https://img.shields.io/github/v/release/XPANGWAN/Marco-RX6?style=for-the-badge&color=777777" alt="أحدث إصدار من MARCO RX6"></a>
+<a href="https://marcorx6app.dpdns.org/#download"><img src="https://img.shields.io/badge/الموقع%20الرسمي-تحميل-777777?style=for-the-badge&logo=android&logoColor=white" alt="التحميل من الموقع الرسمي"></a>
 
 </div>
 
-| المجال | إمكانات المشروع |
-|---|---|
-| 🎮 مكتبة الألعاب | تصفح كتالوج متعدد المنصات والبحث والتصفية وتنظيم الألعاب. |
-| 📥 التنزيلات | إدارة التنزيلات مع الإيقاف المؤقت والاستئناف والإلغاء. |
-| 👤 الحسابات | تسجيل الدخول عبر Google أو البريد الإلكتروني، مع إمكانية المتابعة كزائر. |
-| ☁️ الخدمات المتصلة | التكامل مع Google Drive وBlogger. |
-| 🌐 تجربة الاستخدام | واجهة قابلة للتخصيص ودعم العربية والإنجليزية والفرنسية والإسبانية. |
+### آخر تحديث في MARCO RX6
 
-**[استكشف المستودع](https://github.com/XPANGWAN/Marco-RX6)** · **[التحميل من الموقع الرسمي](https://marcorx6app.dpdns.org/#download)** · **[إصدارات GitHub](https://github.com/XPANGWAN/Marco-RX6/releases/latest)**
+في الإصدار 8.85 تم تقليل الفراغ أسفل **Explore games** في شاشة **HOME / ALL** بمقدار 19dp إجمالاً. التعديل محصور في شاشة ALL، ويحافظ على مساحة الأمان السفلية لنظام Android، ولا يغيّر صفحات التصنيفات بملء الشاشة أو أحجام أغلفة الألعاب.
+
+اجتاز البناء الاختبارات وفحوصات Android lint والتحقق من التوقيع وسلامة الملفات. وتم رفع حزم APK الثلاث ARM64 وARM32 وUniversal ونشر إصدار GitHub المستقر بنجاح.
+
+## مشاريع أخرى
+
+| المشروع | المجال | الحالة |
+|---|---|---|
+| **[MARCO RX6 Telegram Bot](https://github.com/XPANGWAN/marco-rx6-telegram-bot)** | تجهيز منشورات الألعاب وإدارتها ونشرها في قنوات المجتمع | صيانة وتطوير |
+| **[XP PS3 Arabic Studio](https://github.com/XPANGWAN/XP-PS3-Arabic-Studio)** | فكرة أداة ويب لتنظيم ترجمة ملفات ISO لألعاب PS3 وتحديد الملفات التي تحتاج إلى ترجمة | قيد التطوير |
 
 ## التقنيات
 
