@@ -8,7 +8,6 @@
   <p dir="rtl">أطوّر مشاريع وأدوات ويب مستقلة لخدمة مجتمع PlayStation.</p>
   <p>
     <a href="https://github.com/XPANGWAN/XP-WOBKOT"><img src="https://img.shields.io/badge/PROJECT-XP%20WOBKOT-777777?style=for-the-badge&logo=playstation&logoColor=white" alt="XP WOBKOT project"></a>
-    <a href="https://youtube.com/@marco_rx7"><img src="https://img.shields.io/badge/YOUTUBE-CHANNEL-555555?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube channel"></a>
   </p>
 </div>
 
@@ -38,7 +37,6 @@ I'm **XPANGWAN**, an independent developer interested in web development, PlaySt
 
 - **Main website:** [xpangwan.github.io](https://xpangwan.github.io/)
 - **XP WOBKOT:** [Repository](https://github.com/XPANGWAN/XP-WOBKOT) · [Project page](https://xpangwan.github.io/XP-WOBKOT/)
-- **YouTube:** [MARCO Channel](https://youtube.com/@marco_rx7)
 
 ---
 
@@ -74,6 +72,5 @@ JavaScript · HTML · CSS · GitHub
 
 - **الموقع الرئيسي:** [xpangwan.github.io](https://xpangwan.github.io/)
 - **XP WOBKOT:** [المستودع](https://github.com/XPANGWAN/XP-WOBKOT) · [صفحة المشروع](https://xpangwan.github.io/XP-WOBKOT/)
-- **YouTube:** [قناة MARCO](https://youtube.com/@marco_rx7)
 
 </div>
